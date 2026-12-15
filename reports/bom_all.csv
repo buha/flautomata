@@ -1,0 +1,15 @@
+category,item,chosen,price_eur,options,note
+common,audio interface (2 in / 1 out, 48 kHz 24 bit),Behringer UMC202HD,59.90,Scarlett 2i2 used 90 / Scarlett Solo used 70 / any 2-in-2-out owned / M2K AWG+scope 0,only if not owned
+common,electret capsule 4 mm (2 pcs),AliExpress capsule,1.50,Knowles FG-23329 25 / lavalier mic 3-5 / Adafruit MEMS 6 too big,Rig A internal + Rig B external
+common,XLR plug-in power adapter,Rode VXLR+,10.00,none,phantom 48 V to 3-5 V plug-in power
+common,SHT45 breakout x2,Sensirion SHT45,23.98,TMP117 8 T only / DS18B20 2 rejected,1 room + 1 plenum; add third if both rigs run side by side
+common,MCU board (I2C + USB serial),owned (Cora Z7 / M2K / MAX32690 FTHR),0.00,ESP32 / Pi Pico,owned
+common,PVC electrical tape,local,1.00,none,hole closure both rigs
+common,3D-printed parts (Prusa MK3),printed,0.00,none,V-blocks, holders, nozzle, plenum
+rigA,full-range speaker 3 in 4 ohm,generic,4.00,any small speaker owned,300 mm from blowing end on axis
+rigA,speaker amplifier,Marantz PM6003 owned,0.00,PAM8403 1.50 fallback,Source Direct on low volume
+rigB,blower >=60 L/min at 2500 Pa,WS7040-24-V200 with driver,30.00,used CPAP blower 30 / Hailea ACO-318 25 / Secoh JDK-60 55,stage 1
+rigB,pressure sensor 0-2500 Pa,MPXV7002DP module,12.00,ABP2 10 inH2O I2C 28 / MS5525 55 / SDP810 55 rejected,calibrated with manometer
+rigB,water manometer,PPR tube + ruler + caliper,3.00,none,reference 1 Pa = 0.102 mm water
+rigB,air-source box + hose,damping foam + 3 m hose,5.00,none,source at least 3 m away
+rigB,motion stage,Prusa MK3 (Z for d, Y for cov),0.00,used 3018 CNC 120,stage 2 only after stage 1 check
