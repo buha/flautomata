@@ -7,7 +7,8 @@ internal microphone,capsule+cable volume <=100 mm3 60 mm inside bore,Knowles FG-
 internal microphone,capsule+cable volume <=100 mm3 60 mm inside bore,Adafruit analog MEMS mic breakout,https://www.adafruit.com/product/271,6.00,breakout too large for bore,no,no,1,no,no
 electret supply,plug-in power for capsule,XLR to 3.5 mm plug-in power adapter,https://www.thomann.de/gb/rode_vxlr3.htm,10.00,provides plug-in power,maybe,no,1,yes,no
 loudspeaker,full range 100 Hz-3 kHz 300 mm from opening,3 inch full range 4 ohm speaker,https://www.aliexpress.com/w/wholesale-3-inch-full-range-speaker-4-ohm.html,4.00,100 Hz-15 kHz,maybe,ask owner,1,yes,no
-loudspeaker amplifier,drive speaker from interface output,2x3 W class D PAM8403,https://www.aliexpress.com/w/wholesale-PAM8403.html,1.50,3 W class D,maybe,no,1,yes,no
+loudspeaker amplifier,drive speaker from interface output (analog line in),Marantz PM6003 already owned (line input to speaker terminals Source Direct volume low),local,0.00,45 W 8 ohm amp flat with Source Direct,maybe,yes,1,yes,no
+loudspeaker amplifier,drive speaker from interface output,2x3 W class D PAM8403 fallback,https://www.aliexpress.com/w/wholesale-PAM8403.html,1.50,3 W class D,maybe,no,1,no,no
 thermometer,accuracy <=0.2 C logged,Sensirion SHT45 breakout Adafruit,https://www.kiwi-electronics.com/en/sensors-116/temperature-sensors-371/adafruit-sensirion-sht45-precision-temperature-amp-humidity-sensor-stemma-qt-qwiic-11537,11.99,+-0.1 C +-1 %RH,maybe,no,1,yes,no
 hygrometer,accuracy <=3 %RH logged,Sensirion SHT45 breakout same part,https://www.kiwi-electronics.com/en/sensors-116/temperature-sensors-371/adafruit-sensirion-sht45-precision-temperature-amp-humidity-sensor-stemma-qt-qwiic-11537,0.00,included in SHT45,maybe,no,1,yes,no
 thermometer,accuracy <=0.2 C logged,TI TMP117 breakout,https://www.sparkfun.com/products/15805,8.00,+-0.1 C,maybe,no,1,no,no
