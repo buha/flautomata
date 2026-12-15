@@ -229,7 +229,7 @@ Purpose: measure the open-open resonances of a tube to better than 1 cent and te
 
 Follow section 15 for the items of the T2.1 requirement table. Soft cap: 150 EUR.
 
-Success: `rigA/BOM.csv` satisfies the BOM rules of section 15 and its total is at or below the cap.
+Success: `reports/bom_rigA.csv` satisfies the BOM rules of section 15 and its total is at or below the cap.
 
 ### T2.1 `[HW]` Build Rig A
 
@@ -323,7 +323,7 @@ Purchases are made in two stages so that the motion hardware is bought only afte
 - Stage 1 check `[HW]`: on `A-bare-14` 765 mm, obtain one 6 s recording in register 1 with `f0_std_cents ≤ 5.0` (computed as in T3.2). If no clamp position and pressure achieves this, stop and report; do not buy stage 2.
 - Stage 2: motion hardware for `d` and `cov`.
 
-Success: `rigB/BOM.csv` satisfies the BOM rules of section 15, its total is at or below the cap, and the stage 1 check has passed before any stage 2 row is marked as bought.
+Success: `reports/bom_rigB.csv` satisfies the BOM rules of section 15, its total is at or below the cap, and the stage 1 check has passed before any stage 2 row is marked as bought.
 
 ### T3.1 `[HW]` Build Rig B
 
@@ -335,8 +335,8 @@ Success: `rigB/BOM.csv` satisfies the BOM rules of section 15, its total is at o
 | Plenum pressure | sensor range 0 to 2500 Pa or wider, resolution ≤ 2 Pa, logged at ≥ 100 Hz |
 | Pressure control | closed loop on plenum pressure, steady-state error ≤ 2 % of setpoint or 3 Pa, whichever is larger |
 | Nozzle | 3D-printed, straight channel 20 mm long, exit slit 10.0 x 1.0 mm, corners unrounded |
-| Jet-to-edge distance `d` | motorised, range 2 to 12 mm, repeatability ±0.1 mm |
-| Coverage `cov` | motorised flat plate carrying the nozzle, covering 0 to 70 % of the bore opening area, repeatability ±2 % |
+| Jet-to-edge distance `d` | motorised (Prusa MK3 Z axis), range 2 to 12 mm, repeatability ±0.1 mm |
+| Coverage `cov` | motorised (Prusa MK3 Y axis) flat plate carrying the nozzle, covering 0 to 70 % of the bore opening area, repeatability ±2 % |
 | Jet angle `theta` | angle between jet axis and tube axis, manual, indexed at 20, 25, 30, 35, 40, 45 degrees, ±0.5° |
 | Microphone | 500 ± 10 mm from the blowing end, 90° off the tube axis, 48 kHz, 24 bit |
 | Temperature | as in Rig A, plus a second sensor in the plenum |
@@ -488,9 +488,18 @@ There are no open questions.
 
 No part has been selected or priced. The part names below are search starting points only; none has been checked against the requirement tables. A part is acceptable only if its datasheet meets the requirement row.
 
+### Calibration instead of expensive accuracy
+
+Buy sensors whose error is stable and calibrate them against a physical reference; do not pay for a high absolute accuracy that is not needed.
+
+- **Pressure:** MPXV7002DP analog sensor (0-2 kPa, about 12 EUR, error up to 2.5 % FS). Calibrate 10 points against a water U-tube manometer made from clear PPR tube and a 500 mm ruler with a caliper reading the menisci (1 Pa = 0.102 mm of water; 2500 Pa = 255 mm). Store the fitted correction in `rigB/calibration/pressure.json`. Check with a second calibration a month later; if the two differ by more than 2 % FS, replace the sensor. Do not buy the 55 EUR Sensirion or TE parts unless the cheap sensor fails calibration.
+- **Temperature:** SHT45 (about 12 EUR, +-0.1 C, +-1 %RH) instead of calibrated thermometers. One sensor can be checked at 0.0 C in an ice-water slurry.
+- **Frequency:** the audio interface's own crystal (typically 50 ppm, 0.09 cents) is far below the 1 cent target; no calibration needed. Microphone and speaker response do not affect resonance frequencies, only the peak shape, so cheap electret capsules are acceptable; only levels (hnr_db) care about the microphone, and those are compared between recordings of the same microphone.
+- **Nozzle and geometry:** the Prusa MK3 dimensions (0.05 mm steps) and printed gauge blocks set `d`; verify `d` once with a caliper and record the offset per carrier.
+
 ### BOM rules (apply to T2.0 and T3.0)
 
-- File `rigA/BOM.csv` or `rigB/BOM.csv` with columns `item,requirement,candidate,source_url,price_eur,datasheet_value,meets_requirement,already_owned,stage,chosen,bought`.
+- File `reports/bom_rigA.csv` or `reports/bom_rigB.csv` with columns `item,requirement,candidate,source_url,price_eur,datasheet_value,meets_requirement,already_owned,stage,chosen,bought`.
 - `item` and `requirement` are copied from the rig's requirement table; every table row appears.
 - First ask the owner which items he already owns (audio interface, microphones, microcontroller boards, power supplies, 3D printer, CNC). An owned part that meets the requirement is chosen at price 0.
 - For every item not owned, list at least 3 candidates from at least 2 different sellers, found with `ketch search`.
@@ -499,7 +508,7 @@ No part has been selected or priced. The part names below are search starting po
 
 ### Strategies, in the order to try them
 
-1. **Reuse a motion platform instead of buying stages.** A used desktop CNC router of the 3018 class or a retired 3D printer provides three motorised axes, G-code over USB serial, and a frame to clamp the tube to. The nozzle plate replaces the tool head. One axis is `d`, one is `cov`. Accept it only if the measured repeatability meets the T3.1 rows.
+1. **Use the owner's Prusa MK3 as the motion platform (primary, 0 EUR).** Print a nozzle carrier that mounts on the toolhead in place of the fan shroud and a tube cradle that clamps to the bed. G-code moves the nozzle along Z for `d` (2 to 12 mm) and the tube along Y for `cov`; the nozzle is never heated and the extruder is not used. Drive it with `prusa_connect`/serial G-code. Accept it only if the measured repeatability meets the T3.1 rows. Fallback: a used 3018-class CNC (about 120 EUR) or another retired printer, same principle.
 2. **Set pressure by blower speed, not by a valve.** A brushless centrifugal blower of the kind used in CPAP machines is driven by PWM; the control loop acts on speed using the plenum sensor. This removes the regulator and the proportional valve from the BOM.
 3. **Alternative air source:** a linear diaphragm pump (pond or aquarium aeration) with a manual bleed valve and the same sensor loop on a small servo-driven bleed. Use only if strategy 2 cannot reach the noise row.
 4. **Do not buy** a mass flow controller, a workshop compressor, or laboratory translation stages. If the requirements seem to need one of these, stop and ask the owner.

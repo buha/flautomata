@@ -1,0 +1,23 @@
+item,requirement,candidate,source_url,price_eur,datasheet_value,meets_requirement,already_owned,stage,chosen,bought
+air source,>=60 L/min at 2500 Pa oil free,WS7040-24-V200 blower with driver board,https://3dmellow.com/products/mellow-24v-brushless-centrifugal-air-blower-dc-ws7040-7040-blower-fan-65kpa-for-vzbot-hevort-3d-printer,30.00,65 L/min 6.5 kPa 24 V,maybe,no,1,yes,no
+air source,>=60 L/min at 2500 Pa oil free,used CPAP blower ResMed S9,https://www.olx.ro/q-cpap/,30.00,flow unknown verify,maybe,no,1,no,no
+air source,>=60 L/min at 2500 Pa oil free,linear diaphragm pump Secoh JDK-60,https://www.aliexpress.com/w/wholesale-Secoh-JDK-60.html,55.00,60 L/min 0.015 MPa,maybe,no,1,no,no
+air source,>=60 L/min at 2500 Pa oil free,aquarium pump Hailea ACO-318,https://www.aliexpress.com/w/wholesale-Hailea-ACO-318.html,25.00,60 L/min 0.018 MPa,maybe,no,1,no,no
+air-source noise,20 dB below register-1 tone,closed box plus 3 m hose strategy 5,local,5.00,damping foam,maybe,no,1,yes,no
+plenum,>=2 L between source and nozzle,printed/PPR bottle 2 L with ports,local,0.00,>=2 L,maybe,yes,1,yes,no
+plenum pressure,0-2500 Pa resolution <=2 Pa 100 Hz,MPXV7002DP module analog 0-2 kPa,https://www.aliexpress.com/w/wholesale-MPXV7002DP.html,12.00,0-2 kPa analog calibrated with manometer,maybe,no,1,yes,no
+plenum pressure,0-2500 Pa resolution <=2 Pa 100 Hz,Honeywell ABP2 10 inH2O I2C,https://www.mouser.com/c/sensors/pressure-sensors/?q=ABP2,28.00,0-2490 Pa 0.25 %FS 24 bit,maybe,no,1,no,no
+plenum pressure,0-2500 Pa resolution <=2 Pa 100 Hz,Sensirion SDP810-500Pa,https://www.mouser.com/ProductDetail/Sensirion/SDP810-500PA,55.00,range only +-500 Pa,no,no,1,no,no
+plenum pressure,0-2500 Pa resolution <=2 Pa 100 Hz,TE MS5525DSO airspeed module,https://holybro.com/products/digital-air-speed-sensor-standard,55.00,1 psi I2C 6895 Pa,maybe,no,1,no,no
+pressure calibration,reference <=1 Pa resolution,water U-tube manometer PPR tube ruler caliper,local,3.00,1 Pa = 0.102 mm water column 0-2500 Pa,maybe,yes,1,yes,no
+pressure control,closed loop <=2 % setpoint,PWM driver plus MCU firmware owned MCU,local,0.00,100 Hz control loop,maybe,yes,1,yes,no
+nozzle,printed straight channel 20 mm 10.0x1.0 slit,3D printed PETG nozzle Prusa MK3,local,0.00,printed,maybe,yes,1,yes,no
+nozzle variant,alternative 10.0x0.7 slit,3D printed PETG nozzle Prusa MK3,local,0.00,printed,maybe,yes,1,no,no
+jet distance d,range 2-12 mm repeatable 0.1 mm,Prusa MK3 Z axis with printed nozzle holder G-code,local,0.00,0.05 mm steps owned printer,maybe,yes,2,yes,no
+jet distance d,range 2-12 mm repeatable 0.1 mm,used 3018 CNC fallback,https://www.olx.ro/q-cnc-3018/,120.00,0.05 mm steps,maybe,no,2,no,no
+coverage cov,0-70 % repeatable 2 %,Prusa MK3 Y axis with printed coverage plates G-code,local,0.00,0.05 mm steps owned printer,maybe,yes,2,yes,no
+jet angle theta,indexed 20-45 deg +-0.5 deg,printed indexed nozzle carrier,local,0.00,printed,maybe,yes,1,yes,no
+microphone,500 mm from opening 90 deg 48 kHz 24 bit,Behringer ECM8000,https://www.musicstore.de/en_DE/EUR/Behringer-ECM-8000-Measuring-microphone/art-MIC0001581-000,55.00,20 Hz-20 kHz omni,maybe,ask owner,1,yes,no
+microphone,500 mm from opening 90 deg 48 kHz 24 bit,electret capsule in printed tube same as Rig A,local,2.00,f0 only so response not critical,maybe,yes,1,no,no
+temperature,2 sensors room and plenum <=0.2 C,Sensirion SHT45 breakout x2,https://www.kiwi-electronics.com/en/sensors-116/temperature-sensors-371/adafruit-sensirion-sht45-precision-temperature-amp-humidity-sensor-stemma-qt-qwiic-11537,23.98,+-0.1 C,maybe,no,1,yes,no
+fingering,PVC tape,tape,local,1.00,1 layer,maybe,yes,1,yes,no

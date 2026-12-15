@@ -4,3 +4,7 @@ repo/
 *.wav
 *.zip
 __pycache__/
+*.egg-info/
+.local/
+.rewrite/
+.verify/

@@ -1,0 +1,17 @@
+item,requirement,candidate,source_url,price_eur,datasheet_value,meets_requirement,already_owned,stage,chosen,bought
+audio interface,2 inputs 1 output 48 kHz 24 bit same clock,Behringer UMC202HD,https://www.idealo.de/preisvergleich/OffersOfProduct/5063918_-umc202hd-behringer.html,59.90,2 in 2 out 24 bit 48 kHz,maybe,ask owner,1,yes,no
+audio interface,2 inputs 1 output 48 kHz 24 bit same clock,Focusrite Scarlett 2i2 used,https://www.thomann.de/gb/focusrite_scarlett_2i2_4th_gen.htm,90.00,2 in 2 out 24 bit 192 kHz,maybe,ask owner,1,no,no
+audio interface,2 inputs 1 output 48 kHz 24 bit same clock,Focusrite Scarlett Solo used,https://www.thomann.de/gb/focusrite_scarlett_solo_4th_gen.htm,70.00,2 in 2 out 24 bit 192 kHz,maybe,ask owner,1,no,no
+internal microphone,capsule+cable volume <=100 mm3 60 mm inside bore,electret capsule 4 mm omnidirectional 2 pcs,https://www.aliexpress.com/w/wholesale-4mm-electret-microphone-capsule.html,1.50,4x2.2 mm capsule volume <30 mm3,maybe,no,1,yes,no
+internal microphone,capsule+cable volume <=100 mm3 60 mm inside bore,Knowles FG-23329,https://www.mouser.com/ProductDetail/Knowles/FG-23329-P07,25.00,3.6x2.6 mm,maybe,no,1,no,no
+internal microphone,capsule+cable volume <=100 mm3 60 mm inside bore,Adafruit analog MEMS mic breakout,https://www.adafruit.com/product/271,6.00,breakout too large for bore,no,no,1,no,no
+electret supply,plug-in power for capsule,XLR to 3.5 mm plug-in power adapter,https://www.thomann.de/gb/rode_vxlr3.htm,10.00,provides plug-in power,maybe,no,1,yes,no
+loudspeaker,full range 100 Hz-3 kHz 300 mm from opening,3 inch full range 4 ohm speaker,https://www.aliexpress.com/w/wholesale-3-inch-full-range-speaker-4-ohm.html,4.00,100 Hz-15 kHz,maybe,ask owner,1,yes,no
+loudspeaker amplifier,drive speaker from interface output,2x3 W class D PAM8403,https://www.aliexpress.com/w/wholesale-PAM8403.html,1.50,3 W class D,maybe,no,1,yes,no
+thermometer,accuracy <=0.2 C logged,Sensirion SHT45 breakout Adafruit,https://www.kiwi-electronics.com/en/sensors-116/temperature-sensors-371/adafruit-sensirion-sht45-precision-temperature-amp-humidity-sensor-stemma-qt-qwiic-11537,11.99,+-0.1 C +-1 %RH,maybe,no,1,yes,no
+hygrometer,accuracy <=3 %RH logged,Sensirion SHT45 breakout same part,https://www.kiwi-electronics.com/en/sensors-116/temperature-sensors-371/adafruit-sensirion-sht45-precision-temperature-amp-humidity-sensor-stemma-qt-qwiic-11537,0.00,included in SHT45,maybe,no,1,yes,no
+thermometer,accuracy <=0.2 C logged,TI TMP117 breakout,https://www.sparkfun.com/products/15805,8.00,+-0.1 C,maybe,no,1,no,no
+thermometer,accuracy <=0.2 C logged,DS18B20 waterproof,https://www.aliexpress.com/w/wholesale-DS18B20.html,2.00,+-0.5 C,no,no,1,no,no
+support,tube horizontal on two <=10 mm supports,3D printed V-blocks Prusa MK3,local,0.00,printed,maybe,yes,1,yes,no
+hole closure,PVC tape outside surface,PVC electrical tape,local,1.00,1 layer,maybe,yes,1,yes,no
+controller,read SHT45 over I2C existing board,ESP32 devkit or Pi Pico owned,local,0.00,I2C,maybe,yes,1,yes,no
