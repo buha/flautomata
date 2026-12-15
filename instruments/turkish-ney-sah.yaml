@@ -1,0 +1,70 @@
+id: turkish-ney-sah
+source: legacy/analyzer/turkish-ney-sah.analyze.conf
+bore:
+- - 0.0
+  - 15.5
+- - 874.0
+  - 15.5
+wall: 2.25
+holes:
+- - h1
+  - 749.5
+  - 8
+- - h2
+  - 708
+  - 8
+- - h3
+  - 675
+  - 8
+- - h4
+  - 612
+  - 8
+- - h5
+  - 576
+  - 8
+- - h6
+  - 538
+  - 8
+- - h7
+  - 431
+  - 8
+fingerings:
+  p0: []
+  p1:
+  - h1
+  p2:
+  - h1
+  - h2
+  p3:
+  - h1
+  - h2
+  - h3
+  p4:
+  - h1
+  - h2
+  - h3
+  - h4
+  p5:
+  - h1
+  - h2
+  - h3
+  - h4
+  - h5
+  p6:
+  - h1
+  - h2
+  - h3
+  - h4
+  - h5
+  - h6
+  p7:
+  - h1
+  - h2
+  - h3
+  - h4
+  - h5
+  - h6
+  - h7
+tolerance:
+  length: 1.0
+  diameter: 0.5

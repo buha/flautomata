@@ -1,0 +1,70 @@
+id: ppr14.3-770
+source: legacy/analyzer/ppr14.3-770.analyze.conf
+bore:
+- - 0.0
+  - 14.3
+- - 770.0
+  - 14.3
+wall: 3.05
+holes:
+- - h1
+  - 660
+  - 8
+- - h2
+  - 621.5
+  - 8.5
+- - h3
+  - 592
+  - 8
+- - h4
+  - 537.5
+  - 8
+- - h5
+  - 505.5
+  - 8
+- - h6
+  - 472
+  - 8
+- - h7
+  - 379.5
+  - 11.5
+fingerings:
+  p0: []
+  p1:
+  - h1
+  p2:
+  - h1
+  - h2
+  p3:
+  - h1
+  - h2
+  - h3
+  p4:
+  - h1
+  - h2
+  - h3
+  - h4
+  p5:
+  - h1
+  - h2
+  - h3
+  - h4
+  - h5
+  p6:
+  - h1
+  - h2
+  - h3
+  - h4
+  - h5
+  - h6
+  p7:
+  - h1
+  - h2
+  - h3
+  - h4
+  - h5
+  - h6
+  - h7
+tolerance:
+  length: 1.0
+  diameter: 0.5

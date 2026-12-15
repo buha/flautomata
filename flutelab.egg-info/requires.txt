@@ -1,0 +1,7 @@
+openwind==0.12.4
+numpy
+scipy
+pyyaml
+soundfile
+sounddevice
+pytest

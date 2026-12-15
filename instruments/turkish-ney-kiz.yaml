@@ -1,0 +1,70 @@
+id: turkish-ney-kiz
+source: legacy/analyzer/turkish-ney-kiz.analyze.conf
+bore:
+- - 0.0
+  - 17.5
+- - 682.0
+  - 17.5
+wall: 2.25
+holes:
+- - h1
+  - 585.5
+  - 8
+- - h2
+  - 555.5
+  - 8
+- - h3
+  - 525.5
+  - 8
+- - h4
+  - 475
+  - 8
+- - h5
+  - 446.5
+  - 8
+- - h6
+  - 416.5
+  - 8
+- - h7
+  - 334
+  - 8
+fingerings:
+  p0: []
+  p1:
+  - h1
+  p2:
+  - h1
+  - h2
+  p3:
+  - h1
+  - h2
+  - h3
+  p4:
+  - h1
+  - h2
+  - h3
+  - h4
+  p5:
+  - h1
+  - h2
+  - h3
+  - h4
+  - h5
+  p6:
+  - h1
+  - h2
+  - h3
+  - h4
+  - h5
+  - h6
+  p7:
+  - h1
+  - h2
+  - h3
+  - h4
+  - h5
+  - h6
+  - h7
+tolerance:
+  length: 1.0
+  diameter: 0.5

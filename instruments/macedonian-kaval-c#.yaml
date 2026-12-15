@@ -1,0 +1,124 @@
+id: macedonian-kaval-c#
+source: legacy/analyzer/macedonian-kaval-c#.analyze.conf
+bore:
+- - 0.0
+  - 16.0
+- - 692.0
+  - 16.0
+wall: 2.0
+holes:
+- - h1
+  - 622
+  - 8
+- - h2
+  - 584
+  - 8
+- - h3
+  - 543
+  - 8
+- - h4
+  - 481
+  - 8
+- - h5
+  - 458
+  - 8
+- - h6
+  - 431
+  - 8
+- - h7
+  - 401
+  - 8
+- - h8
+  - 374
+  - 8
+- - h9
+  - 345
+  - 8
+- - h10
+  - 315
+  - 8
+- - h11
+  - 288
+  - 8
+fingerings:
+  p0: []
+  p1:
+  - h1
+  p2:
+  - h1
+  - h2
+  p3:
+  - h1
+  - h2
+  - h3
+  p4:
+  - h1
+  - h2
+  - h3
+  - h4
+  p5:
+  - h1
+  - h2
+  - h3
+  - h4
+  - h5
+  p6:
+  - h1
+  - h2
+  - h3
+  - h4
+  - h5
+  - h6
+  p7:
+  - h1
+  - h2
+  - h3
+  - h4
+  - h5
+  - h6
+  - h7
+  p8:
+  - h1
+  - h2
+  - h3
+  - h4
+  - h5
+  - h6
+  - h7
+  - h8
+  p9:
+  - h1
+  - h2
+  - h3
+  - h4
+  - h5
+  - h6
+  - h7
+  - h8
+  - h9
+  p10:
+  - h1
+  - h2
+  - h3
+  - h4
+  - h5
+  - h6
+  - h7
+  - h8
+  - h9
+  - h10
+  p11:
+  - h1
+  - h2
+  - h3
+  - h4
+  - h5
+  - h6
+  - h7
+  - h8
+  - h9
+  - h10
+  - h11
+tolerance:
+  length: 1.0
+  diameter: 0.5

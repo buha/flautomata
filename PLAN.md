@@ -256,7 +256,7 @@ Write `rigA/measure.py` and `flutelab/peaks.py`.
 
 - Stimulus: exponential sine sweep, 80 Hz to 3200 Hz, 20 s, followed by 2 s of silence, peak level set so the microphone channel peaks between −12 and −3 dBFS.
 - Transfer function: `H(f) = FFT(input 1) / FFT(input 2)`, evaluated on the full 22 s record.
-- Peak extraction: for each local maximum of `|H|` between 100 and 3000 Hz that is at least 10 dB above the median of `|H|` in ±20 % around it, fit a single complex Lorentzian plus complex constant to `H` within ±1.5 % of the maximum. Report centre frequency `f` and quality factor `Q`.
+- Peak extraction: for each local maximum of `|H|` between 100 and 3000 Hz that is at least 10 dB above the median of `|H|` in ±20 % around it, fit a single complex Lorentzian plus complex linear background to `H` within ±1.5 % of the maximum. Report centre frequency `f` and quality factor `Q`.
 - One measurement writes `data/rigA/<instrument>/<fingering>/<ISO timestamp>.json` with keys `instrument, fingering, T, RH, peaks: [{n, f, Q}], f20: [...]` and the raw recording next to it as WAV.
 - The tube must rest untouched for 10 minutes before a measurement. `measure.py` refuses to record if `T` changed by more than 0.2 °C in the preceding 60 s.
 
