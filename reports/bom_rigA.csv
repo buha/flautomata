@@ -1,5 +1,6 @@
 item,requirement,candidate,source_url,price_eur,datasheet_value,meets_requirement,already_owned,stage,chosen,bought
 audio interface,2 inputs 1 output 48 kHz 24 bit same clock,Behringer UMC202HD,https://www.idealo.de/preisvergleich/OffersOfProduct/5063918_-umc202hd-behringer.html,59.90,2 in 2 out 24 bit 48 kHz,maybe,ask owner,1,yes,no
+audio interface,2 inputs 1 output 48 kHz 24 bit same clock,Behringer UMC204HD,https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=UMC204HD,69.00,"2 in 4 out 24 bit 192 kHz + MIDI, same 2 preamps",maybe,ask owner,1,no,no
 audio interface,2 inputs 1 output 48 kHz 24 bit same clock,Focusrite Scarlett 2i2 used,https://www.thomann.de/gb/focusrite_scarlett_2i2_4th_gen.htm,90.00,2 in 2 out 24 bit 192 kHz,maybe,ask owner,1,no,no
 audio interface,2 inputs 1 output 48 kHz 24 bit same clock,Focusrite Scarlett Solo used,https://www.thomann.de/gb/focusrite_scarlett_solo_4th_gen.htm,70.00,2 in 2 out 24 bit 192 kHz,maybe,ask owner,1,no,no
 internal microphone,capsule+cable volume <=100 mm3 60 mm inside bore,electret capsule 4 mm omnidirectional 2 pcs,https://www.aliexpress.com/w/wholesale-4mm-electret-microphone-capsule.html,1.50,4x2.2 mm capsule volume <30 mm3,maybe,no,1,yes,no

@@ -1,5 +1,5 @@
 category,item,chosen,price_eur,options,note
-common,audio interface 2 in / 1 out 48 kHz 24 bit,Behringer UMC202HD,59.90,Scarlett 2i2 used 90 / Scarlett Solo used 70 / any 2-in-2-out owned / M2K AWG+scope 0,only if not owned
+common,audio interface 2 in / 1 out 48 kHz 24 bit,Behringer UMC202HD,59.90,"Scarlett 2i2 used 90 / Scarlett Solo used 70 / any 2-in-2-out owned / M2K AWG+scope 0 / Behringer UMC204HD 69 (+MIDI, 4 outs, same inputs)",only if not owned
 common,electret capsule 4 mm (2 pcs),AliExpress capsule,1.50,Knowles FG-23329 25 / lavalier mic 3-5 / Adafruit MEMS 6 too big,Rig A internal + Rig B external
 common,XLR plug-in power adapter,Rode VXLR+,10.00,none,48 V phantom to 3-5 V plug-in power
 common,SHT45 breakout x2,Sensirion SHT45,23.98,TMP117 8 T only / DS18B20 2 rejected,1 room + 1 plenum; add third if both rigs run side by side
