@@ -6,4 +6,4 @@ root=$(cd "$(dirname "$0")/.." && pwd)
 cd "$root/data/legacy"
 curl -L -o /tmp/legacy-wav-2020.zip "$url"
 unzip -o -q /tmp/legacy-wav-2020.zip
-shasum -a 256 -c wav.sha256
+(cd wav && shasum -a 256 -c ../wav.sha256)
