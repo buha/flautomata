@@ -1,0 +1,6 @@
+.venv/
+repo/
+.pi/
+*.wav
+*.zip
+__pycache__/
